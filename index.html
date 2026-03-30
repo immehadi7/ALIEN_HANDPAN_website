@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Alien Handpan — Handcrafted instruments from another dimension. Premium handpan instruments forged in Nitrided steel." />
+  <title>Alien Handpan — Instruments from Another Dimension</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="global.css" />
+  <link rel="stylesheet" href="nav.css" />
+  <link rel="stylesheet" href="home.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="container nav__inner">
+
+      <!-- Logo -->
+      <a href="index.html" class="nav__logo" aria-label="Alien Handpan home">
+        <span class="nav__logo-name">ALIEN</span>
+        <span class="nav__logo-tagline">Handpan</span>
+      </a>
+
+      <!-- Desktop Links -->
+      <ul class="nav__links" role="list">
+        <li><a href="index.html"          class="nav__link active">Home</a></li>
+        <li><a href="pages/shop.html"     class="nav__link">Shop</a></li>
+        <li><a href="pages/about.html"    class="nav__link">Our Craft</a></li>
+        <li><a href="pages/contact.html"  class="nav__link">Contact</a></li>
+      </ul>
+
+      <!-- CTA -->
+      <div class="nav__cta">
+        <a href="pages/shop.html" class="btn btn--outline">
+          <span>Explore Instruments</span>
+        </a>
+        <button class="nav__hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="nav__mobile-menu" role="dialog" aria-label="Mobile navigation">
+    <a href="index.html"         class="nav__mobile-link">Home</a>
+    <a href="pages/shop.html"    class="nav__mobile-link">Shop</a>
+    <a href="pages/about.html"   class="nav__mobile-link">Our Craft</a>
+    <a href="pages/contact.html" class="nav__mobile-link">Contact</a>
+    <a href="pages/shop.html"    class="btn btn--primary"><span>Explore Instruments</span></a>
+  </div>
+
+
+  <!-- ============================================================
+       HERO SECTION
+       ============================================================ -->
+  <section class="hero" aria-labelledby="hero-heading">
+
+    <!-- Decorative background -->
+    <div class="hero__bg" aria-hidden="true"></div>
+
+    <!-- Animated concentric rings -->
+    <div class="hero__rings" aria-hidden="true">
+      <div class="hero__ring"></div>
+      <div class="hero__ring"></div>
+      <div class="hero__ring"></div>
+    </div>
+
+    <!-- Handpan SVG illustration -->
+    <div class="hero__instrument" aria-hidden="true">
+      <svg viewBox="0 0 600 560" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="panGrad" cx="45%" cy="40%" r="60%">
+            <stop offset="0%"   stop-color="#d4a255" stop-opacity="0.9"/>
+            <stop offset="40%"  stop-color="#8a6530" stop-opacity="0.8"/>
+            <stop offset="100%" stop-color="#1a1208" stop-opacity="1"/>
+          </radialGradient>
+          <radialGradient id="panSheen" cx="35%" cy="30%" r="50%">
+            <stop offset="0%"   stop-color="#ffffff" stop-opacity="0.12"/>
+            <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="dingGrad" cx="40%" cy="35%" r="60%">
+            <stop offset="0%"   stop-color="#e8c070"/>
+            <stop offset="100%" stop-color="#6a4510"/>
+          </radialGradient>
+          <filter id="panShadow" x="-20%" y="-20%" width="140%" height="140%">
+            <feDropShadow dx="0" dy="20" stdDeviation="30" flood-color="#c8974a" flood-opacity="0.25"/>
+          </filter>
+        </defs>
+
+        <!-- Pan body -->
+        <ellipse cx="300" cy="265" rx="255" ry="248" fill="url(#panGrad)" filter="url(#panShadow)"/>
+        <!-- Sheen overlay -->
+        <ellipse cx="300" cy="265" rx="255" ry="248" fill="url(#panSheen)"/>
+
+        <!-- Outer rim detail -->
+        <ellipse cx="300" cy="265" rx="255" ry="248" fill="none" stroke="#c8974a" stroke-width="1.5" stroke-opacity="0.4"/>
+        <ellipse cx="300" cy="265" rx="240" ry="233" fill="none" stroke="#c8974a" stroke-width="0.8" stroke-opacity="0.2"/>
+
+        <!-- Ding (center note) -->
+        <circle cx="300" cy="225" r="52" fill="url(#dingGrad)" stroke="#e8c070" stroke-width="1"/>
+        <circle cx="300" cy="225" r="44" fill="none"            stroke="#e8c070" stroke-width="0.6" stroke-opacity="0.5"/>
+        <ellipse cx="290" cy="215" rx="18" ry="12" fill="white" fill-opacity="0.08"/>
+
+        <!-- Tone fields — 8 notes in a circle around ding -->
+        <!-- Note 1 — top -->
+        <ellipse cx="300" cy="118" rx="36" ry="30" fill="#b07828" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.6"/>
+        <ellipse cx="294" cy="112" rx="10" ry="7"  fill="white"  fill-opacity="0.07"/>
+
+        <!-- Note 2 — top-right -->
+        <ellipse cx="413" cy="150" rx="36" ry="30" fill="#a06a20" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.6"
+          transform="rotate(45 413 150)"/>
+        <ellipse cx="407" cy="145" rx="10" ry="7"  fill="white"  fill-opacity="0.07" transform="rotate(45 407 145)"/>
+
+        <!-- Note 3 — right -->
+        <ellipse cx="468" cy="270" rx="30" ry="36" fill="#b07828" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.6"/>
+        <ellipse cx="462" cy="264" rx="7"  ry="10" fill="white"  fill-opacity="0.07"/>
+
+        <!-- Note 4 — bottom-right -->
+        <ellipse cx="413" cy="388" rx="36" ry="30" fill="#a06a20" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.6"
+          transform="rotate(-45 413 388)"/>
+        <ellipse cx="407" cy="382" rx="10" ry="7"  fill="white"  fill-opacity="0.07" transform="rotate(-45 407 382)"/>
+
+        <!-- Note 5 — bottom -->
+        <ellipse cx="300" cy="420" rx="36" ry="30" fill="#b07828" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.6"/>
+        <ellipse cx="294" cy="414" rx="10" ry="7"  fill="white"  fill-opacity="0.07"/>
+
+        <!-- Note 6 — bottom-left -->
+        <ellipse cx="187" cy="388" rx="36" ry="30" fill="#a06a20" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.6"
+          transform="rotate(45 187 388)"/>
+        <ellipse cx="181" cy="382" rx="10" ry="7"  fill="white"  fill-opacity="0.07" transform="rotate(45 181 382)"/>
+
+        <!-- Note 7 — left -->
+        <ellipse cx="132" cy="270" rx="30" ry="36" fill="#b07828" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.6"/>
+        <ellipse cx="126" cy="264" rx="7"  ry="10" fill="white"  fill-opacity="0.07"/>
+
+        <!-- Note 8 — top-left -->
+        <ellipse cx="187" cy="150" rx="36" ry="30" fill="#a06a20" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.6"
+          transform="rotate(-45 187 150)"/>
+        <ellipse cx="181" cy="144" rx="10" ry="7"  fill="white"  fill-opacity="0.07" transform="rotate(-45 181 144)"/>
+
+        <!-- Bottom dome shadow suggestion -->
+        <ellipse cx="300" cy="500" rx="200" ry="30" fill="#c8974a" fill-opacity="0.06"/>
+      </svg>
+    </div>
+
+    <!-- Hero content -->
+    <div class="container">
+      <div class="hero__content">
+        <p class="hero__eyebrow">Nitrided Steel · Hand Forged</p>
+        <h1 class="hero__title" id="hero-heading">
+          ALIEN<br>
+          <span>HANDPAN</span>
+        </h1>
+        <p class="hero__desc">
+          Instruments crafted at the intersection of science and soul. Each pan is hand-hammered, 
+          individually tuned, and forged to resonate across dimensions.
+        </p>
+        <div class="hero__actions">
+          <a href="pages/shop.html" class="btn btn--primary">
+            <span>Explore Instruments</span>
+            <span class="btn-icon">→</span>
+          </a>
+          <a href="pages/about.html" class="btn btn--ghost">
+            <span>Our Process</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero__scroll" aria-hidden="true">
+      <div class="hero__scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       STATS BAR
+       ============================================================ -->
+  <div class="stats-bar" aria-label="Key statistics">
+    <div class="container">
+      <div class="stats-bar__grid">
+        <div class="stat-item reveal">
+          <div class="stat-item__number">400+</div>
+          <div class="stat-item__label">Instruments Crafted</div>
+        </div>
+        <div class="stat-item reveal reveal--delay-1">
+          <div class="stat-item__number">38</div>
+          <div class="stat-item__label">Scales Available</div>
+        </div>
+        <div class="stat-item reveal reveal--delay-2">
+          <div class="stat-item__number">62</div>
+          <div class="stat-item__label">Countries Reached</div>
+        </div>
+        <div class="stat-item reveal reveal--delay-3">
+          <div class="stat-item__number">12yr</div>
+          <div class="stat-item__label">Master Craft Experience</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ============================================================
+       CRAFT / ABOUT SECTION
+       ============================================================ -->
+  <section class="section craft" id="craft" aria-labelledby="craft-heading">
+    <div class="container">
+      <div class="craft__grid">
+
+        <!-- Visual -->
+        <div class="craft__visual reveal">
+          <div class="craft__image-wrap">
+            <!-- Placeholder using SVG art for handpan forge imagery -->
+            <svg viewBox="0 0 480 640" xmlns="http://www.w3.org/2000/svg" class="craft__image" style="background:#0d0d18;">
+              <defs>
+                <radialGradient id="forgeGlow" cx="50%" cy="60%" r="50%">
+                  <stop offset="0%"   stop-color="#c8974a" stop-opacity="0.3"/>
+                  <stop offset="100%" stop-color="#050509" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <rect width="480" height="640" fill="#0a0a12"/>
+              <ellipse cx="240" cy="380" rx="180" ry="160" fill="url(#forgeGlow)"/>
+              <!-- Stylised workshop silhouette -->
+              <circle cx="240" cy="300" r="130" fill="#141420" stroke="#c8974a" stroke-width="1" stroke-opacity="0.3"/>
+              <circle cx="240" cy="300" r="112" fill="#0d0d18" stroke="#c8974a" stroke-width="0.5" stroke-opacity="0.2"/>
+              <!-- Hammer strike lines -->
+              <line x1="190" y1="230" x2="220" y2="260" stroke="#c8974a" stroke-width="2" stroke-opacity="0.5" stroke-linecap="round"/>
+              <line x1="280" y1="240" x2="260" y2="265" stroke="#c8974a" stroke-width="1.5" stroke-opacity="0.35" stroke-linecap="round"/>
+              <line x1="240" y1="200" x2="240" y2="240" stroke="#c8974a" stroke-width="1" stroke-opacity="0.25" stroke-linecap="round"/>
+              <!-- Ding centre -->
+              <circle cx="240" cy="290" r="30" fill="#1a1208" stroke="#e8c070" stroke-width="1.2"/>
+              <circle cx="232" cy="283" r="9"  fill="white" fill-opacity="0.05"/>
+              <!-- Text overlay -->
+              <text x="240" y="500" font-family="serif" font-size="13" fill="#c8974a" fill-opacity="0.6" text-anchor="middle" letter-spacing="4">HAND FORGED</text>
+              <text x="240" y="522" font-family="serif" font-size="11" fill="#8a8278" text-anchor="middle" letter-spacing="3">EST. 2012</text>
+              <!-- Decorative corner marks -->
+              <line x1="20"  y1="20"  x2="50"  y2="20"  stroke="#c8974a" stroke-width="1" stroke-opacity="0.3"/>
+              <line x1="20"  y1="20"  x2="20"  y2="50"  stroke="#c8974a" stroke-width="1" stroke-opacity="0.3"/>
+              <line x1="460" y1="20"  x2="430" y2="20"  stroke="#c8974a" stroke-width="1" stroke-opacity="0.3"/>
+              <line x1="460" y1="20"  x2="460" y2="50"  stroke="#c8974a" stroke-width="1" stroke-opacity="0.3"/>
+              <line x1="20"  y1="620" x2="50"  y2="620" stroke="#c8974a" stroke-width="1" stroke-opacity="0.3"/>
+              <line x1="20"  y1="620" x2="20"  y2="590" stroke="#c8974a" stroke-width="1" stroke-opacity="0.3"/>
+              <line x1="460" y1="620" x2="430" y2="620" stroke="#c8974a" stroke-width="1" stroke-opacity="0.3"/>
+              <line x1="460" y1="620" x2="460" y2="590" stroke="#c8974a" stroke-width="1" stroke-opacity="0.3"/>
+            </svg>
+          </div>
+          <!-- Year badge -->
+          <div class="craft__badge">
+            <span class="craft__badge-number">12</span>
+            <span class="craft__badge-text">Years of Mastery</span>
+          </div>
+        </div>
+
+        <!-- Body -->
+        <div class="craft__body reveal reveal--delay-1">
+          <p class="section-label">Our Philosophy</p>
+          <h2 class="section-title" id="craft-heading">
+            Where Steel Becomes <em>Soul</em>
+          </h2>
+          <p class="craft__text">
+            Every Alien Handpan is a singular act of creation. Forged from aerospace-grade 
+            Nitrided steel and shaped by thousands of precise hammer strikes, each instrument 
+            carries an irreplaceable sonic fingerprint.
+          </p>
+          <p class="craft__text">
+            We don't manufacture instruments — we bring them into existence, one resonant 
+            note at a time.
+          </p>
+
+          <ul class="craft__features" role="list">
+            <li class="craft__feature">
+              <div class="craft__feature-icon" aria-hidden="true">◈</div>
+              <div>
+                <div class="craft__feature-title">Nitrided Steel</div>
+                <p class="craft__feature-desc">Surface-hardened for superior corrosion resistance and a warm, complex tone that deepens with age.</p>
+              </div>
+            </li>
+            <li class="craft__feature">
+              <div class="craft__feature-icon" aria-hidden="true">◎</div>
+              <div>
+                <div class="craft__feature-title">Individual Tuning</div>
+                <p class="craft__feature-desc">Each note hand-tuned to within 1 cent of target frequency — a process taking up to 40 hours per instrument.</p>
+              </div>
+            </li>
+            <li class="craft__feature">
+              <div class="craft__feature-icon" aria-hidden="true">⬡</div>
+              <div>
+                <div class="craft__feature-title">Lifetime Guarantee</div>
+                <p class="craft__feature-desc">We stand behind every instrument we forge. Free re-tuning within 2 years, lifetime structural warranty.</p>
+              </div>
+            </li>
+          </ul>
+
+          <a href="pages/about.html" class="btn btn--outline">
+            <span>Discover Our Process</span>
+            <span>→</span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       PRODUCTS / FEATURED INSTRUMENTS
+       ============================================================ -->
+  <section class="section products" id="instruments" aria-labelledby="products-heading">
+    <div class="container">
+      <div class="products__header">
+        <div>
+          <p class="section-label">The Collection</p>
+          <h2 class="section-title" id="products-heading">
+            Featured <em>Instruments</em>
+          </h2>
+        </div>
+        <a href="pages/shop.html" class="btn btn--ghost reveal">
+          <span>View All Instruments</span>
+        </a>
+      </div>
+
+      <div class="products__grid">
+
+        <!-- Product 1 -->
+        <article class="product-card reveal" aria-label="D Kurd 9 handpan">
+          <div class="product-card__image-wrap">
+            <span class="product-card__badge product-card__badge--new">New</span>
+            <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" class="product-card__image">
+              <defs>
+                <radialGradient id="p1g" cx="40%" cy="35%" r="65%">
+                  <stop offset="0%"   stop-color="#c8974a"/>
+                  <stop offset="100%" stop-color="#1a0e04"/>
+                </radialGradient>
+              </defs>
+              <circle cx="150" cy="150" r="128" fill="url(#p1g)"/>
+              <circle cx="150" cy="150" r="128" fill="none" stroke="#e8c070" stroke-width="1" stroke-opacity="0.3"/>
+              <circle cx="150" cy="150" r="36"  fill="#8a5a1a" stroke="#e8c070" stroke-width="1"/>
+              <circle cx="143" cy="144" rx="10" ry="7" fill="white" fill-opacity="0.08"/>
+              <ellipse cx="150" cy="60"  rx="22" ry="18" fill="#a06828" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5"/>
+              <ellipse cx="228" cy="96"  rx="22" ry="18" fill="#8a5a1a" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(40 228 96)"/>
+              <ellipse cx="248" cy="185" rx="18" ry="22" fill="#a06828" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5"/>
+              <ellipse cx="207" cy="258" rx="22" ry="18" fill="#8a5a1a" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(-40 207 258)"/>
+              <ellipse cx="94"  cy="258" rx="22" ry="18" fill="#a06828" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(40 94 258)"/>
+              <ellipse cx="53"  cy="185" rx="18" ry="22" fill="#8a5a1a" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5"/>
+              <ellipse cx="73"  cy="96"  rx="22" ry="18" fill="#a06828" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(-40 73 96)"/>
+            </svg>
+          </div>
+          <div class="product-card__body">
+            <p class="product-card__scale">D Minor · 9 Notes</p>
+            <h3 class="product-card__name">Kurd Resonance</h3>
+            <p class="product-card__notes">D3 A3 Bb3 C4 D4 E4 F4 G4 A4</p>
+            <div class="product-card__footer">
+              <div class="product-card__price"><sub>$</sub>2,400</div>
+              <a href="pages/shop.html" class="product-card__add" aria-label="Add Kurd Resonance to cart">+</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="product-card reveal reveal--delay-1" aria-label="E Amara 10 handpan">
+          <div class="product-card__image-wrap">
+            <span class="product-card__badge product-card__badge--limited">Limited</span>
+            <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" class="product-card__image">
+              <defs>
+                <radialGradient id="p2g" cx="40%" cy="35%" r="65%">
+                  <stop offset="0%"   stop-color="#7aa0b8"/>
+                  <stop offset="100%" stop-color="#0a1018"/>
+                </radialGradient>
+              </defs>
+              <circle cx="150" cy="150" r="128" fill="url(#p2g)"/>
+              <circle cx="150" cy="150" r="128" fill="none" stroke="#9bbccc" stroke-width="1" stroke-opacity="0.3"/>
+              <circle cx="150" cy="150" r="36"  fill="#3a6070" stroke="#9bbccc" stroke-width="1"/>
+              <ellipse cx="150" cy="55"  rx="22" ry="18" fill="#4a7890" stroke="#9bbccc" stroke-width="0.8" stroke-opacity="0.5"/>
+              <ellipse cx="220" cy="85"  rx="22" ry="18" fill="#3a6070" stroke="#9bbccc" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(36 220 85)"/>
+              <ellipse cx="248" cy="165" rx="18" ry="22" fill="#4a7890" stroke="#9bbccc" stroke-width="0.8" stroke-opacity="0.5"/>
+              <ellipse cx="220" cy="240" rx="22" ry="18" fill="#3a6070" stroke="#9bbccc" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(-36 220 240)"/>
+              <ellipse cx="150" cy="262" rx="22" ry="18" fill="#4a7890" stroke="#9bbccc" stroke-width="0.8" stroke-opacity="0.5"/>
+              <ellipse cx="80"  cy="240" rx="22" ry="18" fill="#3a6070" stroke="#9bbccc" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(36 80 240)"/>
+              <ellipse cx="52"  cy="165" rx="18" ry="22" fill="#4a7890" stroke="#9bbccc" stroke-width="0.8" stroke-opacity="0.5"/>
+              <ellipse cx="80"  cy="85"  rx="22" ry="18" fill="#3a6070" stroke="#9bbccc" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(-36 80 85)"/>
+            </svg>
+          </div>
+          <div class="product-card__body">
+            <p class="product-card__scale">E Minor · 10 Notes</p>
+            <h3 class="product-card__name">Amara Celestial</h3>
+            <p class="product-card__notes">E3 B3 C#4 D4 E4 F#4 G4 A4 B4 C#5</p>
+            <div class="product-card__footer">
+              <div class="product-card__price"><sub>$</sub>2,750</div>
+              <a href="pages/shop.html" class="product-card__add" aria-label="Add Amara Celestial to cart">+</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 3 -->
+        <article class="product-card reveal reveal--delay-2" aria-label="C# Pygmy 9 handpan">
+          <div class="product-card__image-wrap">
+            <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" class="product-card__image">
+              <defs>
+                <radialGradient id="p3g" cx="40%" cy="35%" r="65%">
+                  <stop offset="0%"   stop-color="#8a7a60"/>
+                  <stop offset="100%" stop-color="#100e08"/>
+                </radialGradient>
+              </defs>
+              <circle cx="150" cy="150" r="128" fill="url(#p3g)"/>
+              <circle cx="150" cy="150" r="128" fill="none" stroke="#c8b888" stroke-width="1" stroke-opacity="0.3"/>
+              <circle cx="150" cy="150" r="36"  fill="#5a4a28" stroke="#c8b888" stroke-width="1"/>
+              <ellipse cx="150" cy="58"  rx="22" ry="18" fill="#6a5830" stroke="#c8b888" stroke-width="0.8" stroke-opacity="0.5"/>
+              <ellipse cx="226" cy="98"  rx="22" ry="18" fill="#5a4a28" stroke="#c8b888" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(40 226 98)"/>
+              <ellipse cx="246" cy="185" rx="18" ry="22" fill="#6a5830" stroke="#c8b888" stroke-width="0.8" stroke-opacity="0.5"/>
+              <ellipse cx="200" cy="258" rx="22" ry="18" fill="#5a4a28" stroke="#c8b888" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(-40 200 258)"/>
+              <ellipse cx="100" cy="258" rx="22" ry="18" fill="#6a5830" stroke="#c8b888" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(40 100 258)"/>
+              <ellipse cx="54"  cy="185" rx="18" ry="22" fill="#5a4a28" stroke="#c8b888" stroke-width="0.8" stroke-opacity="0.5"/>
+              <ellipse cx="74"  cy="98"  rx="22" ry="18" fill="#6a5830" stroke="#c8b888" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(-40 74 98)"/>
+            </svg>
+          </div>
+          <div class="product-card__body">
+            <p class="product-card__scale">C# Minor · 9 Notes</p>
+            <h3 class="product-card__name">Pygmy Earth</h3>
+            <p class="product-card__notes">C#3 G#3 A3 B3 C#4 D#4 E4 F#4 G#4</p>
+            <div class="product-card__footer">
+              <div class="product-card__price"><sub>$</sub>2,200</div>
+              <a href="pages/shop.html" class="product-card__add" aria-label="Add Pygmy Earth to cart">+</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SCALE EXPLORER
+       ============================================================ -->
+  <section class="section scales" id="scales" aria-labelledby="scales-heading">
+    <div class="container">
+      <div class="scales__inner">
+
+        <!-- Left: Tabs -->
+        <div>
+          <p class="section-label reveal">Scale Explorer</p>
+          <h2 class="section-title reveal reveal--delay-1" id="scales-heading">
+            Find Your <em>Voice</em>
+          </h2>
+          <p class="craft__text reveal reveal--delay-2" style="margin-top:1rem">
+            The scale you choose defines your emotional journey. 
+            Explore our most-loved tunings and hear the difference.
+          </p>
+
+          <nav class="scales__tabs" aria-label="Scale selection">
+            <button class="scale-tab active" data-scale="kurd">
+              <span class="scale-tab__name">Kurd</span>
+              <span class="scale-tab__key">D Minor</span>
+              <span class="scale-tab__arrow">→</span>
+            </button>
+            <button class="scale-tab" data-scale="amara">
+              <span class="scale-tab__name">Amara</span>
+              <span class="scale-tab__key">E Minor</span>
+              <span class="scale-tab__arrow">→</span>
+            </button>
+            <button class="scale-tab" data-scale="pygmy">
+              <span class="scale-tab__name">Pygmy</span>
+              <span class="scale-tab__key">C# Minor</span>
+              <span class="scale-tab__arrow">→</span>
+            </button>
+            <button class="scale-tab" data-scale="celtic">
+              <span class="scale-tab__name">Celtic Minor</span>
+              <span class="scale-tab__key">D Minor</span>
+              <span class="scale-tab__arrow">→</span>
+            </button>
+            <button class="scale-tab" data-scale="integral">
+              <span class="scale-tab__name">Integral</span>
+              <span class="scale-tab__key">F# Major</span>
+              <span class="scale-tab__arrow">→</span>
+            </button>
+          </nav>
+        </div>
+
+        <!-- Right: Scale display -->
+        <div class="scale-display reveal reveal--delay-2">
+          <div class="scale-display__pan">
+            <svg viewBox="0 0 480 480" xmlns="http://www.w3.org/2000/svg" class="handpan-svg" style="transition: filter 0.4s ease;">
+              <defs>
+                <radialGradient id="sdGrad" cx="40%" cy="35%" r="65%">
+                  <stop offset="0%"   stop-color="#c8974a"/>
+                  <stop offset="100%" stop-color="#1a0e04"/>
+                </radialGradient>
+              </defs>
+              <circle cx="240" cy="240" r="218" fill="url(#sdGrad)"/>
+              <circle cx="240" cy="240" r="218" fill="none" stroke="#e8c070" stroke-width="1.2" stroke-opacity="0.35"/>
+              <circle cx="240" cy="240" r="50"  fill="#8a5a1a" stroke="#e8c070" stroke-width="1.2"/>
+              <ellipse cx="232" cy="232" rx="14" ry="10" fill="white" fill-opacity="0.07"/>
+              <!-- 9 tone fields -->
+              <ellipse cx="240" cy="92"  rx="30" ry="25" fill="#a06828" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5"/>
+              <ellipse cx="354" cy="128" rx="30" ry="25" fill="#8a5a1a" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(40 354 128)"/>
+              <ellipse cx="396" cy="250" rx="25" ry="30" fill="#a06828" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5"/>
+              <ellipse cx="342" cy="362" rx="30" ry="25" fill="#8a5a1a" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(-40 342 362)"/>
+              <ellipse cx="240" cy="396" rx="30" ry="25" fill="#a06828" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5"/>
+              <ellipse cx="138" cy="362" rx="30" ry="25" fill="#8a5a1a" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(40 138 362)"/>
+              <ellipse cx="84"  cy="250" rx="25" ry="30" fill="#a06828" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5"/>
+              <ellipse cx="126" cy="128" rx="30" ry="25" fill="#8a5a1a" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(-40 126 128)"/>
+            </svg>
+          </div>
+
+          <div class="scale-display__info">
+            <div class="scale-display__name">D Kurd</div>
+            <div class="scale-display__notes">D3 — A3 Bb3 C4 D4 E4 F4 G4 A4</div>
+            <p class="scale-display__desc">The Kurd scale is one of the most popular scales for handpan, known for its deeply meditative and slightly melancholic tone. Perfect for solo performances and meditation sessions.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       TESTIMONIALS
+       ============================================================ -->
+  <section class="section testimonials" aria-labelledby="testimonials-heading">
+    <div class="container">
+      <p class="section-label reveal">Voices of Players</p>
+      <h2 class="section-title reveal reveal--delay-1" id="testimonials-heading">
+        What Musicians <em>Say</em>
+      </h2>
+
+      <div class="testimonials__grid">
+
+        <div class="testimonial-card reveal">
+          <div class="testimonial-card__stars" aria-label="5 stars">★★★★★</div>
+          <p class="testimonial-card__text">
+            "The craftsmanship is unlike anything I've experienced. Every note sings with 
+            an almost supernatural clarity. This instrument has changed my practice forever."
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar" aria-hidden="true">A</div>
+            <div>
+              <div class="testimonial-card__name">Aria Nakamura</div>
+              <div class="testimonial-card__location">Tokyo, Japan</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal reveal--delay-1">
+          <div class="testimonial-card__stars" aria-label="5 stars">★★★★★</div>
+          <p class="testimonial-card__text">
+            "I've played 12 different handpan brands over the years. The Alien Kurd 
+            Resonance simply exists on another level — the sustain, the overtones, the feel."
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar" aria-hidden="true">M</div>
+            <div>
+              <div class="testimonial-card__name">Marcus Vidal</div>
+              <div class="testimonial-card__location">Barcelona, Spain</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal reveal--delay-2">
+          <div class="testimonial-card__stars" aria-label="5 stars">★★★★★</div>
+          <p class="testimonial-card__text">
+            "From ordering to delivery the experience was exceptional. The instrument arrived 
+            perfectly tuned, beautifully packaged, and ready to play. Truly alien quality."
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar" aria-hidden="true">S</div>
+            <div>
+              <div class="testimonial-card__name">Sofia Eriksson</div>
+              <div class="testimonial-card__location">Stockholm, Sweden</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       CTA BANNER
+       ============================================================ -->
+  <section class="cta-banner" aria-labelledby="cta-heading">
+    <div class="container">
+      <h2 class="cta-banner__title reveal" id="cta-heading">
+        READY TO <span style="background:linear-gradient(135deg,var(--color-primary-light),var(--color-primary-dark));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">RESONATE</span>?
+      </h2>
+      <p class="cta-banner__sub reveal reveal--delay-1">
+        Each instrument is available in limited quantities. 
+        Reserve yours before the next series closes.
+      </p>
+      <div class="cta-banner__actions reveal reveal--delay-2">
+        <a href="pages/shop.html" class="btn btn--primary">
+          <span>View Available Instruments</span>
+          <span class="btn-icon">→</span>
+        </a>
+        <a href="pages/contact.html" class="btn btn--outline">
+          <span>Request Custom Order</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+
+        <!-- Brand -->
+        <div>
+          <div class="footer__brand-name">ALIEN</div>
+          <p class="footer__brand-desc">
+            Handcrafted handpan instruments forged from aerospace-grade Nitrided steel. 
+            Each instrument is a singular work of art and science.
+          </p>
+          <div class="footer__social" aria-label="Social media links">
+            <a href="#" class="footer__social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="footer__social-link" aria-label="YouTube">▶</a>
+            <a href="#" class="footer__social-link" aria-label="Facebook">f</a>
+            <a href="#" class="footer__social-link" aria-label="Spotify">♪</a>
+          </div>
+        </div>
+
+        <!-- Instruments -->
+        <div>
+          <div class="footer__col-title">Instruments</div>
+          <ul class="footer__links" role="list">
+            <li><a href="pages/shop.html" class="footer__link">All Instruments</a></li>
+            <li><a href="pages/shop.html" class="footer__link">D Minor Scales</a></li>
+            <li><a href="pages/shop.html" class="footer__link">E Minor Scales</a></li>
+            <li><a href="pages/shop.html" class="footer__link">Custom Orders</a></li>
+            <li><a href="pages/shop.html" class="footer__link">Accessories</a></li>
+          </ul>
+        </div>
+
+        <!-- Company -->
+        <div>
+          <div class="footer__col-title">Company</div>
+          <ul class="footer__links" role="list">
+            <li><a href="pages/about.html"   class="footer__link">Our Craft</a></li>
+            <li><a href="pages/about.html"   class="footer__link">The Team</a></li>
+            <li><a href="pages/about.html"   class="footer__link">Process</a></li>
+            <li><a href="pages/contact.html" class="footer__link">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Support -->
+        <div>
+          <div class="footer__col-title">Support</div>
+          <ul class="footer__links" role="list">
+            <li><a href="#" class="footer__link">Tuning Guide</a></li>
+            <li><a href="#" class="footer__link">Care & Maintenance</a></li>
+            <li><a href="#" class="footer__link">Shipping Policy</a></li>
+            <li><a href="#" class="footer__link">Returns</a></li>
+            <li><a href="#" class="footer__link">Warranty</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2025 Alien Handpan. All rights reserved.</p>
+        <div class="footer__legal-links">
+          <a href="#" class="footer__legal-link">Privacy Policy</a>
+          <a href="#" class="footer__legal-link">Terms of Service</a>
+          <a href="#" class="footer__legal-link">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./main.js"></script>
+</body>
+</html>

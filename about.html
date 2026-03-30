@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The story behind Alien Handpan — our craft, our philosophy, and the people who forge every instrument by hand." />
+  <title>Our Craft — Alien Handpan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="../css/global.css" />
+  <link rel="stylesheet" href="../css/nav.css" />
+  <link rel="stylesheet" href="../css/home.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="container nav__inner">
+      <a href="../index.html" class="nav__logo">
+        <span class="nav__logo-name">ALIEN</span>
+        <span class="nav__logo-tagline">Handpan</span>
+      </a>
+      <ul class="nav__links" role="list">
+        <li><a href="../index.html" class="nav__link">Home</a></li>
+        <li><a href="shop.html"    class="nav__link">Shop</a></li>
+        <li><a href="about.html"   class="nav__link active">Our Craft</a></li>
+        <li><a href="contact.html" class="nav__link">Contact</a></li>
+      </ul>
+      <div class="nav__cta">
+        <a href="shop.html" class="btn btn--outline"><span>Explore Instruments</span></a>
+        <button class="nav__hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="nav__mobile-menu" role="dialog">
+    <a href="../index.html" class="nav__mobile-link">Home</a>
+    <a href="shop.html"    class="nav__mobile-link">Shop</a>
+    <a href="about.html"   class="nav__mobile-link">Our Craft</a>
+    <a href="contact.html" class="nav__mobile-link">Contact</a>
+  </div>
+
+
+  <!-- ============================================================
+       STORY SECTION
+       ============================================================ -->
+  <section class="about-story" aria-labelledby="story-heading">
+    <div class="container">
+      <div class="about-story__grid">
+
+        <!-- Images -->
+        <div class="about-story__images reveal">
+          <!-- Main image — SVG forge art -->
+          <svg viewBox="0 0 480 600" xmlns="http://www.w3.org/2000/svg" class="about-story__img-main" style="background:#0a0a12;display:block;">
+            <defs>
+              <radialGradient id="forgeMain" cx="50%" cy="70%" r="55%">
+                <stop offset="0%"   stop-color="#c8974a" stop-opacity="0.25"/>
+                <stop offset="100%" stop-color="#050509" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <rect width="480" height="600" fill="#0a0a12"/>
+            <ellipse cx="240" cy="400" rx="200" ry="170" fill="url(#forgeMain)"/>
+            <!-- Stylised pan silhouette -->
+            <circle cx="240" cy="310" r="155" fill="#0f0f1a" stroke="#c8974a" stroke-width="1.2" stroke-opacity="0.35"/>
+            <circle cx="240" cy="310" r="138" fill="#0d0d18" stroke="#c8974a" stroke-width="0.6" stroke-opacity="0.18"/>
+            <circle cx="240" cy="310" r="45"  fill="#181008" stroke="#e8c070" stroke-width="1.2" stroke-opacity="0.7"/>
+            <!-- 7 tone fields -->
+            <ellipse cx="240" cy="192" rx="28" ry="22" fill="#1e1408" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5"/>
+            <ellipse cx="336" cy="228" rx="28" ry="22" fill="#181208" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(40 336 228)"/>
+            <ellipse cx="370" cy="325" rx="22" ry="28" fill="#1e1408" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5"/>
+            <ellipse cx="317" cy="415" rx="28" ry="22" fill="#181208" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(-40 317 415)"/>
+            <ellipse cx="163" cy="415" rx="28" ry="22" fill="#1e1408" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(40 163 415)"/>
+            <ellipse cx="110" cy="325" rx="22" ry="28" fill="#181208" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5"/>
+            <ellipse cx="144" cy="228" rx="28" ry="22" fill="#1e1408" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(-40 144 228)"/>
+            <!-- Workshop label -->
+            <text x="240" y="540" font-family="'Cormorant Garamond', serif" font-size="14" fill="#c8974a" fill-opacity="0.7" text-anchor="middle" letter-spacing="5" font-style="italic">The Forge</text>
+            <!-- Corner ornaments -->
+            <path d="M20,20 L50,20 M20,20 L20,50" stroke="#c8974a" stroke-width="1" stroke-opacity="0.3" fill="none"/>
+            <path d="M460,20 L430,20 M460,20 L460,50" stroke="#c8974a" stroke-width="1" stroke-opacity="0.3" fill="none"/>
+            <path d="M20,580 L50,580 M20,580 L20,550" stroke="#c8974a" stroke-width="1" stroke-opacity="0.3" fill="none"/>
+            <path d="M460,580 L430,580 M460,580 L460,550" stroke="#c8974a" stroke-width="1" stroke-opacity="0.3" fill="none"/>
+          </svg>
+
+          <!-- Accent image -->
+          <svg viewBox="0 0 280 280" xmlns="http://www.w3.org/2000/svg" class="about-story__img-accent" style="background:#080810;display:block;">
+            <defs>
+              <radialGradient id="accentGrad" cx="40%" cy="40%" r="60%">
+                <stop offset="0%"   stop-color="#c8974a" stop-opacity="0.2"/>
+                <stop offset="100%" stop-color="#050509" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <rect width="280" height="280" fill="#080810"/>
+            <rect width="280" height="280" fill="url(#accentGrad)"/>
+            <!-- Hammers / tools silhouette suggestion -->
+            <line x1="80"  y1="60"  x2="200" y2="220" stroke="#c8974a" stroke-width="6" stroke-linecap="round" stroke-opacity="0.5"/>
+            <rect x="55" y="40" width="50" height="30" rx="4" fill="#c8974a" fill-opacity="0.4"/>
+            <circle cx="200" cy="220" r="20" fill="#1a1208" stroke="#e8c070" stroke-width="1.2"/>
+            <text x="140" y="265" font-family="sans-serif" font-size="9" fill="#8a8278" text-anchor="middle" letter-spacing="3">HAND FORGED</text>
+          </svg>
+
+          <!-- Year label -->
+          <div class="about-story__year">2012</div>
+        </div>
+
+        <!-- Body -->
+        <div class="about-story__body reveal reveal--delay-1">
+          <p class="section-label">Our Origin</p>
+          <h1 class="section-title" id="story-heading">
+            Born from<br>
+            Steel & <em>Silence</em>
+          </h1>
+
+          <p class="about-story__text">
+            Alien Handpan was founded in 2012 by master tuner and sound architect 
+            <strong style="color:var(--color-text)">Joren Voss</strong>, who became 
+            captivated by the haunting beauty of the handpan after hearing one played 
+            in a Berlin underground gallery.
+          </p>
+
+          <div class="about-story__quote">
+            <blockquote>
+              "The first note I heard from a handpan stopped time. 
+              I knew immediately I would spend my life learning to create that sound."
+            </blockquote>
+            <cite>— Joren Voss, Founder</cite>
+          </div>
+
+          <p class="about-story__text">
+            After years of training under master builders in Germany and Switzerland, 
+            Joren established the Alien Handpan forge — a facility where science and 
+            intuition merge. Every instrument begins as a flat sheet of aerospace-grade 
+            steel and ends as a resonant universe.
+          </p>
+
+          <a href="shop.html" class="btn btn--primary" style="margin-top:1rem">
+            <span>Discover the Instruments</span>
+            <span class="btn-icon">→</span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       VALUES SECTION
+       ============================================================ -->
+  <section class="section values" aria-labelledby="values-heading">
+    <div class="container">
+      <div style="text-align:center">
+        <p class="section-label reveal" style="justify-content:center">What Drives Us</p>
+        <h2 class="section-title reveal reveal--delay-1" id="values-heading">
+          Our Core <em>Values</em>
+        </h2>
+      </div>
+
+      <div class="values__grid">
+        <div class="value-card reveal">
+          <div class="value-card__icon" aria-hidden="true">◈</div>
+          <h3 class="value-card__title">Precision</h3>
+          <p class="value-card__text">Every note is tuned to within 1 cent of the target frequency. No compromises.</p>
+        </div>
+        <div class="value-card reveal reveal--delay-1">
+          <div class="value-card__icon" aria-hidden="true">◎</div>
+          <h3 class="value-card__title">Resonance</h3>
+          <p class="value-card__text">We pursue the richest, most complex overtone structures possible in handpan acoustics.</p>
+        </div>
+        <div class="value-card reveal reveal--delay-2">
+          <div class="value-card__icon" aria-hidden="true">⬡</div>
+          <h3 class="value-card__title">Integrity</h3>
+          <p class="value-card__text">We only release instruments we would proudly play ourselves. Every piece carries our name.</p>
+        </div>
+        <div class="value-card reveal reveal--delay-3">
+          <div class="value-card__icon" aria-hidden="true">✦</div>
+          <h3 class="value-card__title">Legacy</h3>
+          <p class="value-card__text">Built to last generations. Our instruments improve with age, like a fine instrument should.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       TEAM SECTION
+       ============================================================ -->
+  <section class="section team" aria-labelledby="team-heading">
+    <div class="container">
+      <div style="text-align:center">
+        <p class="section-label reveal" style="justify-content:center">The Makers</p>
+        <h2 class="section-title reveal reveal--delay-1" id="team-heading">
+          Meet the <em>Team</em>
+        </h2>
+      </div>
+
+      <div class="team__grid">
+
+        <div class="team-card reveal">
+          <div class="team-card__photo-wrap">
+            <div class="team-card__photo" style="margin:0 auto">J</div>
+          </div>
+          <h3 class="team-card__name">Joren Voss</h3>
+          <p class="team-card__role">Founder · Master Tuner</p>
+          <p class="team-card__bio">With 20 years of experience in steelwork and acoustics, Joren brings both technical mastery and profound musicality to every instrument.</p>
+        </div>
+
+        <div class="team-card reveal reveal--delay-1">
+          <div class="team-card__photo-wrap">
+            <div class="team-card__photo" style="margin:0 auto">L</div>
+          </div>
+          <h3 class="team-card__name">Lena Hartmann</h3>
+          <p class="team-card__role">Lead Shaper</p>
+          <p class="team-card__bio">Lena trained in traditional metalworking before discovering the handpan. Her shaping technique produces extraordinary depth and consistency.</p>
+        </div>
+
+        <div class="team-card reveal reveal--delay-2">
+          <div class="team-card__photo-wrap">
+            <div class="team-card__photo" style="margin:0 auto">R</div>
+          </div>
+          <h3 class="team-card__name">Ravi Mendez</h3>
+          <p class="team-card__role">Acoustic Engineer</p>
+          <p class="team-card__bio">Ravi bridges the world of physics and music, using frequency analysis and spectral mapping to push the boundaries of what handpan can sound like.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       PROCESS TIMELINE
+       ============================================================ -->
+  <section class="section process" aria-labelledby="process-heading">
+    <div class="container">
+      <div style="text-align:center">
+        <p class="section-label reveal" style="justify-content:center">How It's Made</p>
+        <h2 class="section-title reveal reveal--delay-1" id="process-heading">
+          The <em>Process</em>
+        </h2>
+      </div>
+
+      <div class="process__timeline reveal" style="margin-top:5rem">
+        <div class="process__line">
+          <div class="process__line-fill"></div>
+        </div>
+
+        <div class="process__steps">
+
+          <div class="process-step done">
+            <div class="process-step__dot">1</div>
+            <h3 class="process-step__title">Steel Selection</h3>
+            <p class="process-step__desc">Aerospace-grade DC04 or stainless steel sheet, rigorously tested for grain structure.</p>
+          </div>
+
+          <div class="process-step done">
+            <div class="process-step__dot">2</div>
+            <h3 class="process-step__title">Deep Drawing</h3>
+            <p class="process-step__desc">Each shell is pressed and stretched into its dome form over multiple heating and cooling cycles.</p>
+          </div>
+
+          <div class="process-step done">
+            <div class="process-step__dot">3</div>
+            <h3 class="process-step__title">Gas Nitriding</h3>
+            <p class="process-step__desc">Surface treatment at 500°C hardens the steel and develops the signature tonal warmth.</p>
+          </div>
+
+          <div class="process-step done">
+            <div class="process-step__dot">4</div>
+            <h3 class="process-step__title">Tuning</h3>
+            <p class="process-step__desc">30–50 hours of hand tuning per instrument. Each note shaped until the fundamental and overtones align perfectly.</p>
+          </div>
+
+          <div class="process-step">
+            <div class="process-step__dot">5</div>
+            <h3 class="process-step__title">Certification</h3>
+            <p class="process-step__desc">Final spectral analysis, artist review, and documentation before every instrument leaves the forge.</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CTA Banner -->
+  <section class="cta-banner" aria-labelledby="cta2-heading">
+    <div class="container">
+      <h2 class="cta-banner__title reveal" id="cta2-heading">
+        HEAR THE <span style="background:linear-gradient(135deg,var(--color-primary-light),var(--color-primary-dark));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">DIFFERENCE</span>
+      </h2>
+      <p class="cta-banner__sub reveal reveal--delay-1">
+        Twelve years of mastery, one instrument at a time.
+      </p>
+      <div class="cta-banner__actions reveal reveal--delay-2">
+        <a href="shop.html"    class="btn btn--primary"><span>Browse Instruments</span><span class="btn-icon">→</span></a>
+        <a href="contact.html" class="btn btn--outline"><span>Request Custom Order</span></a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand-name">ALIEN</div>
+          <p class="footer__brand-desc">Handcrafted handpan instruments forged from aerospace-grade Nitrided steel.</p>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="footer__social-link" aria-label="YouTube">▶</a>
+            <a href="#" class="footer__social-link" aria-label="Facebook">f</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__col-title">Instruments</div>
+          <ul class="footer__links">
+            <li><a href="shop.html" class="footer__link">All Instruments</a></li>
+            <li><a href="shop.html" class="footer__link">Custom Orders</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Company</div>
+          <ul class="footer__links">
+            <li><a href="about.html"   class="footer__link">Our Craft</a></li>
+            <li><a href="contact.html" class="footer__link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Support</div>
+          <ul class="footer__links">
+            <li><a href="#" class="footer__link">Shipping Policy</a></li>
+            <li><a href="#" class="footer__link">Warranty</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2025 Alien Handpan. All rights reserved.</p>
+        <div class="footer__legal-links">
+          <a href="#" class="footer__legal-link">Privacy Policy</a>
+          <a href="#" class="footer__legal-link">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shop all Alien Handpan instruments. Browse by scale, price, and material. Free shipping worldwide." />
+  <title>Shop — Alien Handpan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="../css/global.css" />
+  <link rel="stylesheet" href="../css/nav.css" />
+  <link rel="stylesheet" href="../css/home.css" />
+  <link rel="stylesheet" href="../css/shop.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="container nav__inner">
+      <a href="../index.html" class="nav__logo" aria-label="Alien Handpan home">
+        <span class="nav__logo-name">ALIEN</span>
+        <span class="nav__logo-tagline">Handpan</span>
+      </a>
+      <ul class="nav__links" role="list">
+        <li><a href="../index.html" class="nav__link">Home</a></li>
+        <li><a href="shop.html"    class="nav__link active">Shop</a></li>
+        <li><a href="about.html"   class="nav__link">Our Craft</a></li>
+        <li><a href="contact.html" class="nav__link">Contact</a></li>
+      </ul>
+      <div class="nav__cta">
+        <a href="contact.html" class="btn btn--outline"><span>Custom Order</span></a>
+        <button class="nav__hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="nav__mobile-menu" role="dialog" aria-label="Mobile navigation">
+    <a href="../index.html" class="nav__mobile-link">Home</a>
+    <a href="shop.html"    class="nav__mobile-link">Shop</a>
+    <a href="about.html"   class="nav__mobile-link">Our Craft</a>
+    <a href="contact.html" class="nav__mobile-link">Contact</a>
+  </div>
+
+
+  <!-- ============================================================
+       PAGE HERO
+       ============================================================ -->
+  <section class="page-hero" aria-labelledby="shop-heading">
+    <div class="container">
+      <p class="section-label page-hero__label">The Collection</p>
+      <h1 class="page-hero__title" id="shop-heading">INSTRUMENTS</h1>
+      <p class="page-hero__desc">
+        Each instrument is hand-forged, individually tuned, and 
+        available in strictly limited quantities.
+      </p>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SHOP LAYOUT
+       ============================================================ -->
+  <div class="shop">
+    <div class="container">
+      <div class="shop__inner">
+
+        <!-- ---- Filters Sidebar ---- -->
+        <aside class="shop__filters" aria-label="Product filters">
+
+          <div class="filters__title">
+            Filters
+            <button class="filters__clear">Clear all</button>
+          </div>
+
+          <!-- Scale Filter -->
+          <div class="filter-group">
+            <div class="filter-group__label">Scale</div>
+            <div class="filter-group__options">
+              <label class="filter-option">
+                <input type="checkbox" checked />
+                D Minor (Kurd)
+                <span class="filter-option__count">4</span>
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" />
+                E Minor (Amara)
+                <span class="filter-option__count">3</span>
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" />
+                C# Minor (Pygmy)
+                <span class="filter-option__count">2</span>
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" />
+                D Celtic Minor
+                <span class="filter-option__count">3</span>
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" />
+                F# Integral
+                <span class="filter-option__count">2</span>
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" />
+                Other Scales
+                <span class="filter-option__count">8</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Notes Filter -->
+          <div class="filter-group">
+            <div class="filter-group__label">Number of Notes</div>
+            <div class="filter-group__options">
+              <label class="filter-option">
+                <input type="checkbox" />
+                8 Notes
+                <span class="filter-option__count">3</span>
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" checked />
+                9 Notes
+                <span class="filter-option__count">8</span>
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" />
+                10 Notes
+                <span class="filter-option__count">5</span>
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" />
+                12+ Notes
+                <span class="filter-option__count">2</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Material Filter -->
+          <div class="filter-group">
+            <div class="filter-group__label">Material</div>
+            <div class="filter-group__options">
+              <label class="filter-option">
+                <input type="checkbox" checked />
+                Nitrided Steel
+                <span class="filter-option__count">14</span>
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" />
+                Stainless Steel
+                <span class="filter-option__count">6</span>
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" />
+                Ember Steel
+                <span class="filter-option__count">2</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Price Range -->
+          <div class="filter-group">
+            <div class="filter-group__label">Price Range</div>
+            <div class="price-range">
+              <input type="range" min="1500" max="5000" value="3500" />
+              <div class="price-range__labels">
+                <span>$1,500</span>
+                <span class="max-val">$3,500</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Availability -->
+          <div class="filter-group">
+            <div class="filter-group__label">Availability</div>
+            <div class="filter-group__options">
+              <label class="filter-option">
+                <input type="checkbox" checked />
+                In Stock
+                <span class="filter-option__count">12</span>
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" />
+                Pre-Order
+                <span class="filter-option__count">4</span>
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" />
+                Custom Order
+              </label>
+            </div>
+          </div>
+
+        </aside>
+
+
+        <!-- ---- Products Grid ---- -->
+        <main class="shop__products" id="main-content">
+
+          <!-- Toolbar -->
+          <div class="shop__toolbar">
+            <p class="shop__count">Showing <strong>12</strong> instruments</p>
+            <div class="shop__sort">
+              <label for="sort-select">Sort:</label>
+              <select id="sort-select" aria-label="Sort products">
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="newest">Newest</option>
+              </select>
+            </div>
+            <div class="shop__view-toggle" role="group" aria-label="View mode">
+              <button class="view-toggle-btn active" data-view="grid" aria-label="Grid view">⊞</button>
+              <button class="view-toggle-btn"        data-view="list" aria-label="List view">≡</button>
+            </div>
+          </div>
+
+          <!-- Products -->
+          <div class="shop__products-grid">
+
+            <!-- Product 1 -->
+            <article class="product-card reveal">
+              <div class="product-card__image-wrap">
+                <span class="product-card__badge product-card__badge--new">New</span>
+                <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" class="product-card__image">
+                  <defs><radialGradient id="s1g" cx="40%" cy="35%" r="65%"><stop offset="0%" stop-color="#c8974a"/><stop offset="100%" stop-color="#1a0e04"/></radialGradient></defs>
+                  <circle cx="150" cy="150" r="128" fill="url(#s1g)"/>
+                  <circle cx="150" cy="150" r="128" fill="none" stroke="#e8c070" stroke-width="1" stroke-opacity="0.3"/>
+                  <circle cx="150" cy="150" r="36"  fill="#8a5a1a" stroke="#e8c070" stroke-width="1"/>
+                  <ellipse cx="150" cy="60"  rx="22" ry="18" fill="#a06828" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5"/>
+                  <ellipse cx="228" cy="96"  rx="22" ry="18" fill="#8a5a1a" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(40 228 96)"/>
+                  <ellipse cx="248" cy="185" rx="18" ry="22" fill="#a06828" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5"/>
+                  <ellipse cx="207" cy="258" rx="22" ry="18" fill="#8a5a1a" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(-40 207 258)"/>
+                  <ellipse cx="94"  cy="258" rx="22" ry="18" fill="#a06828" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(40 94 258)"/>
+                  <ellipse cx="53"  cy="185" rx="18" ry="22" fill="#8a5a1a" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5"/>
+                  <ellipse cx="73"  cy="96"  rx="22" ry="18" fill="#a06828" stroke="#e8c070" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(-40 73 96)"/>
+                </svg>
+              </div>
+              <div class="product-card__body">
+                <p class="product-card__scale">D Minor · 9 Notes</p>
+                <h3 class="product-card__name">Kurd Resonance</h3>
+                <p class="product-card__notes">D3 A3 Bb3 C4 D4 E4 F4 G4 A4</p>
+                <div class="product-card__footer">
+                  <div class="product-card__price"><sub>$</sub>2,400</div>
+                  <button class="product-card__add" aria-label="Add to cart">+</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Product 2 -->
+            <article class="product-card reveal reveal--delay-1">
+              <div class="product-card__image-wrap">
+                <span class="product-card__badge product-card__badge--limited">Limited</span>
+                <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" class="product-card__image">
+                  <defs><radialGradient id="s2g" cx="40%" cy="35%" r="65%"><stop offset="0%" stop-color="#7aa0b8"/><stop offset="100%" stop-color="#0a1018"/></radialGradient></defs>
+                  <circle cx="150" cy="150" r="128" fill="url(#s2g)"/>
+                  <circle cx="150" cy="150" r="128" fill="none" stroke="#9bbccc" stroke-width="1" stroke-opacity="0.3"/>
+                  <circle cx="150" cy="150" r="36"  fill="#3a6070" stroke="#9bbccc" stroke-width="1"/>
+                  <ellipse cx="150" cy="55"  rx="22" ry="18" fill="#4a7890" stroke="#9bbccc" stroke-width="0.8" stroke-opacity="0.5"/>
+                  <ellipse cx="230" cy="92"  rx="22" ry="18" fill="#3a6070" stroke="#9bbccc" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(36 230 92)"/>
+                  <ellipse cx="248" cy="178" rx="18" ry="22" fill="#4a7890" stroke="#9bbccc" stroke-width="0.8" stroke-opacity="0.5"/>
+                  <ellipse cx="218" cy="255" rx="22" ry="18" fill="#3a6070" stroke="#9bbccc" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(-36 218 255)"/>
+                  <ellipse cx="150" cy="262" rx="22" ry="18" fill="#4a7890" stroke="#9bbccc" stroke-width="0.8" stroke-opacity="0.5"/>
+                  <ellipse cx="82"  cy="255" rx="22" ry="18" fill="#3a6070" stroke="#9bbccc" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(36 82 255)"/>
+                  <ellipse cx="52"  cy="178" rx="18" ry="22" fill="#4a7890" stroke="#9bbccc" stroke-width="0.8" stroke-opacity="0.5"/>
+                  <ellipse cx="70"  cy="92"  rx="22" ry="18" fill="#3a6070" stroke="#9bbccc" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(-36 70 92)"/>
+                </svg>
+              </div>
+              <div class="product-card__body">
+                <p class="product-card__scale">E Minor · 10 Notes</p>
+                <h3 class="product-card__name">Amara Celestial</h3>
+                <p class="product-card__notes">E3 B3 C#4 D4 E4 F#4 G4 A4 B4 C#5</p>
+                <div class="product-card__footer">
+                  <div class="product-card__price"><sub>$</sub>2,750</div>
+                  <button class="product-card__add" aria-label="Add to cart">+</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Product 3 -->
+            <article class="product-card reveal reveal--delay-2">
+              <div class="product-card__image-wrap">
+                <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" class="product-card__image">
+                  <defs><radialGradient id="s3g" cx="40%" cy="35%" r="65%"><stop offset="0%" stop-color="#8a7a60"/><stop offset="100%" stop-color="#100e08"/></radialGradient></defs>
+                  <circle cx="150" cy="150" r="128" fill="url(#s3g)"/>
+                  <circle cx="150" cy="150" r="128" fill="none" stroke="#c8b888" stroke-width="1" stroke-opacity="0.3"/>
+                  <circle cx="150" cy="150" r="36"  fill="#5a4a28" stroke="#c8b888" stroke-width="1"/>
+                  <ellipse cx="150" cy="58"  rx="22" ry="18" fill="#6a5830" stroke="#c8b888" stroke-width="0.8" stroke-opacity="0.5"/>
+                  <ellipse cx="226" cy="98"  rx="22" ry="18" fill="#5a4a28" stroke="#c8b888" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(40 226 98)"/>
+                  <ellipse cx="246" cy="185" rx="18" ry="22" fill="#6a5830" stroke="#c8b888" stroke-width="0.8" stroke-opacity="0.5"/>
+                  <ellipse cx="200" cy="258" rx="22" ry="18" fill="#5a4a28" stroke="#c8b888" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(-40 200 258)"/>
+                  <ellipse cx="100" cy="258" rx="22" ry="18" fill="#6a5830" stroke="#c8b888" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(40 100 258)"/>
+                  <ellipse cx="54"  cy="185" rx="18" ry="22" fill="#5a4a28" stroke="#c8b888" stroke-width="0.8" stroke-opacity="0.5"/>
+                  <ellipse cx="74"  cy="98"  rx="22" ry="18" fill="#6a5830" stroke="#c8b888" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(-40 74 98)"/>
+                </svg>
+              </div>
+              <div class="product-card__body">
+                <p class="product-card__scale">C# Minor · 9 Notes</p>
+                <h3 class="product-card__name">Pygmy Earth</h3>
+                <p class="product-card__notes">C#3 G#3 A3 B3 C#4 D#4 E4 F#4 G#4</p>
+                <div class="product-card__footer">
+                  <div class="product-card__price"><sub>$</sub>2,200</div>
+                  <button class="product-card__add" aria-label="Add to cart">+</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Product 4 -->
+            <article class="product-card reveal">
+              <div class="product-card__image-wrap">
+                <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" class="product-card__image">
+                  <defs><radialGradient id="s4g" cx="40%" cy="35%" r="65%"><stop offset="0%" stop-color="#9060a0"/><stop offset="100%" stop-color="#0e0812"/></radialGradient></defs>
+                  <circle cx="150" cy="150" r="128" fill="url(#s4g)"/>
+                  <circle cx="150" cy="150" r="128" fill="none" stroke="#c090d0" stroke-width="1" stroke-opacity="0.3"/>
+                  <circle cx="150" cy="150" r="36"  fill="#502860" stroke="#c090d0" stroke-width="1"/>
+                  <ellipse cx="150" cy="58"  rx="22" ry="18" fill="#6a3878" stroke="#c090d0" stroke-width="0.8" stroke-opacity="0.5"/>
+                  <ellipse cx="228" cy="95"  rx="22" ry="18" fill="#502860" stroke="#c090d0" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(40 228 95)"/>
+                  <ellipse cx="247" cy="184" rx="18" ry="22" fill="#6a3878" stroke="#c090d0" stroke-width="0.8" stroke-opacity="0.5"/>
+                  <ellipse cx="207" cy="258" rx="22" ry="18" fill="#502860" stroke="#c090d0" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(-40 207 258)"/>
+                  <ellipse cx="94"  cy="258" rx="22" ry="18" fill="#6a3878" stroke="#c090d0" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(40 94 258)"/>
+                  <ellipse cx="53"  cy="184" rx="18" ry="22" fill="#502860" stroke="#c090d0" stroke-width="0.8" stroke-opacity="0.5"/>
+                  <ellipse cx="72"  cy="95"  rx="22" ry="18" fill="#6a3878" stroke="#c090d0" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(-40 72 95)"/>
+                </svg>
+              </div>
+              <div class="product-card__body">
+                <p class="product-card__scale">D Minor · 9 Notes</p>
+                <h3 class="product-card__name">Celtic Void</h3>
+                <p class="product-card__notes">D3 A3 C4 D4 E4 F4 G4 A4 C5</p>
+                <div class="product-card__footer">
+                  <div class="product-card__price"><sub>$</sub>2,350</div>
+                  <button class="product-card__add" aria-label="Add to cart">+</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Product 5 -->
+            <article class="product-card reveal reveal--delay-1">
+              <div class="product-card__image-wrap">
+                <span class="product-card__badge product-card__badge--new">New</span>
+                <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" class="product-card__image">
+                  <defs><radialGradient id="s5g" cx="40%" cy="35%" r="65%"><stop offset="0%" stop-color="#60a070"/><stop offset="100%" stop-color="#081008"/></radialGradient></defs>
+                  <circle cx="150" cy="150" r="128" fill="url(#s5g)"/>
+                  <circle cx="150" cy="150" r="128" fill="none" stroke="#80c090" stroke-width="1" stroke-opacity="0.3"/>
+                  <circle cx="150" cy="150" r="36"  fill="#285838" stroke="#80c090" stroke-width="1"/>
+                  <ellipse cx="150" cy="55"  rx="22" ry="18" fill="#386848" stroke="#80c090" stroke-width="0.8" stroke-opacity="0.5"/>
+                  <ellipse cx="230" cy="90"  rx="22" ry="18" fill="#285838" stroke="#80c090" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(36 230 90)"/>
+                  <ellipse cx="250" cy="175" rx="18" ry="22" fill="#386848" stroke="#80c090" stroke-width="0.8" stroke-opacity="0.5"/>
+                  <ellipse cx="220" cy="252" rx="22" ry="18" fill="#285838" stroke="#80c090" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(-36 220 252)"/>
+                  <ellipse cx="150" cy="264" rx="22" ry="18" fill="#386848" stroke="#80c090" stroke-width="0.8" stroke-opacity="0.5"/>
+                  <ellipse cx="80"  cy="252" rx="22" ry="18" fill="#285838" stroke="#80c090" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(36 80 252)"/>
+                  <ellipse cx="50"  cy="175" rx="18" ry="22" fill="#386848" stroke="#80c090" stroke-width="0.8" stroke-opacity="0.5"/>
+                  <ellipse cx="70"  cy="90"  rx="22" ry="18" fill="#285838" stroke="#80c090" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(-36 70 90)"/>
+                </svg>
+              </div>
+              <div class="product-card__body">
+                <p class="product-card__scale">F# Major · 10 Notes</p>
+                <h3 class="product-card__name">Integral Zenith</h3>
+                <p class="product-card__notes">F#3 C#4 D4 E4 F#4 G#4 A4 B4 C#5 D5</p>
+                <div class="product-card__footer">
+                  <div class="product-card__price"><sub>$</sub>2,900</div>
+                  <button class="product-card__add" aria-label="Add to cart">+</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Product 6 -->
+            <article class="product-card reveal reveal--delay-2">
+              <div class="product-card__image-wrap">
+                <span class="product-card__badge product-card__badge--limited">Limited</span>
+                <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" class="product-card__image">
+                  <defs><radialGradient id="s6g" cx="40%" cy="35%" r="65%"><stop offset="0%" stop-color="#b06040"/><stop offset="100%" stop-color="#100804"/></radialGradient></defs>
+                  <circle cx="150" cy="150" r="128" fill="url(#s6g)"/>
+                  <circle cx="150" cy="150" r="128" fill="none" stroke="#d08060" stroke-width="1" stroke-opacity="0.3"/>
+                  <circle cx="150" cy="150" r="36"  fill="#6a2810" stroke="#d08060" stroke-width="1"/>
+                  <ellipse cx="150" cy="58"  rx="22" ry="18" fill="#8a3818" stroke="#d08060" stroke-width="0.8" stroke-opacity="0.5"/>
+                  <ellipse cx="226" cy="98"  rx="22" ry="18" fill="#6a2810" stroke="#d08060" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(40 226 98)"/>
+                  <ellipse cx="246" cy="185" rx="18" ry="22" fill="#8a3818" stroke="#d08060" stroke-width="0.8" stroke-opacity="0.5"/>
+                  <ellipse cx="200" cy="258" rx="22" ry="18" fill="#6a2810" stroke="#d08060" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(-40 200 258)"/>
+                  <ellipse cx="100" cy="258" rx="22" ry="18" fill="#8a3818" stroke="#d08060" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(40 100 258)"/>
+                  <ellipse cx="54"  cy="185" rx="18" ry="22" fill="#6a2810" stroke="#d08060" stroke-width="0.8" stroke-opacity="0.5"/>
+                  <ellipse cx="74"  cy="98"  rx="22" ry="18" fill="#8a3818" stroke="#d08060" stroke-width="0.8" stroke-opacity="0.5" transform="rotate(-40 74 98)"/>
+                </svg>
+              </div>
+              <div class="product-card__body">
+                <p class="product-card__scale">B Minor · 9 Notes</p>
+                <h3 class="product-card__name">Ember Solstice</h3>
+                <p class="product-card__notes">B3 F#3 A3 B3 C#4 D4 E4 F#4 A4</p>
+                <div class="product-card__footer">
+                  <div class="product-card__price"><sub>$</sub>3,100</div>
+                  <button class="product-card__add" aria-label="Add to cart">+</button>
+                </div>
+              </div>
+            </article>
+
+          </div><!-- /.shop__products-grid -->
+
+          <!-- Pagination -->
+          <nav class="shop__pagination" aria-label="Product pages">
+            <button class="pagination-btn" aria-label="Previous page">‹</button>
+            <button class="pagination-btn active" aria-label="Page 1" aria-current="page">1</button>
+            <button class="pagination-btn" aria-label="Page 2">2</button>
+            <button class="pagination-btn" aria-label="Page 3">3</button>
+            <button class="pagination-btn" aria-label="Next page">›</button>
+          </nav>
+
+        </main><!-- /.shop__products -->
+
+      </div><!-- /.shop__inner -->
+    </div>
+  </div><!-- /.shop -->
+
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand-name">ALIEN</div>
+          <p class="footer__brand-desc">Handcrafted handpan instruments forged from aerospace-grade Nitrided steel.</p>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="footer__social-link" aria-label="YouTube">▶</a>
+            <a href="#" class="footer__social-link" aria-label="Facebook">f</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__col-title">Instruments</div>
+          <ul class="footer__links">
+            <li><a href="shop.html" class="footer__link">All Instruments</a></li>
+            <li><a href="shop.html" class="footer__link">D Minor Scales</a></li>
+            <li><a href="shop.html" class="footer__link">Custom Orders</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Company</div>
+          <ul class="footer__links">
+            <li><a href="about.html"   class="footer__link">Our Craft</a></li>
+            <li><a href="contact.html" class="footer__link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Support</div>
+          <ul class="footer__links">
+            <li><a href="#" class="footer__link">Shipping Policy</a></li>
+            <li><a href="#" class="footer__link">Returns</a></li>
+            <li><a href="#" class="footer__link">Warranty</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2025 Alien Handpan. All rights reserved.</p>
+        <div class="footer__legal-links">
+          <a href="#" class="footer__legal-link">Privacy Policy</a>
+          <a href="#" class="footer__legal-link">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
